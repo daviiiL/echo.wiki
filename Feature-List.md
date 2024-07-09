@@ -9,7 +9,7 @@
 ## 3. Favorites
 * Logged-in users can like and unlike articles
 
-## 4. Search
+## 4. Article Search
 * Logged-in users can search for articles and news with their relevance tags.
 
 #Coming soon!
@@ -21,5 +21,5 @@
 ## 5. Notifications
 * Logged-in users can receive a notification when a user follows them or likes their tweet.
 
-## 6. Search
+## 6. User Search
 * Logged-in users can search other user's profiles and view them.
