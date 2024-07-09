@@ -1,19 +1,23 @@
-# MVP's Feature List
+# Feature List
 
-## 1. Posts
-* Logged-in users can create, view, edit, and delete their posts.
+## 1. Articles
+* Logged-in users can create, view, edit, and delete their articles.
 
 ## 2. Comments
 * Logged-in users can create, view, edit, and delete comments.
 
 ## 3. Favorites
-* Logged-in users can like and unlike posts
+* Logged-in users can like and unlike articles
+
+## 4. Search
+* Logged-in users can search for articles and news with their relevance tags.
+
+#Coming soon!
 
 ## 4. Following Users
 * Logged-in users can follow and unfollow other users.
 * Logged-in users can view their followers and who they follow.
 
-# Bonus Features
 ## 5. Notifications
 * Logged-in users can receive a notification when a user follows them or likes their tweet.
 

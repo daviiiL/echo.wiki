@@ -38,39 +38,39 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## 1. FauxTweets
+## 1. Articles
 
-### Create FauxTweets
+### Create Articles
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged in user, I want to be able to post new Articles
+  * When I'm on the `/new-story` page:
+    * I can write and submit a new article
+      * So that I can share my thoughts and knowledge with the internet.
 
-### Viewing FauxTweets
+### Viewing Articles
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+* As a logged in _or_ logged out user, I want to be able to view most recent articles.
+  * When I'm on the `/` page:
+    * I can view the most recent articles and news by categories.
+      * So that I can read and interact with the author and other uses via comments.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+* As a logged in _or_ logged out user, I want to be able to view a specific article or news and its comments.
+  * When I'm on the `/words/:articleId` page:
+    * I can view the content of the article, its author information, likes and comments.
+      * So that I can read the article in interest and interact with the rest of the internet via commenting.
 
-### Updating FauxTweets
+### Updating Articles
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged in user, I would like to be able to edit my articles as many times as I need to and publish my updated article with ease.
+  * When I'm on the `/account/my-stories` ane `/words/:articleId` pages:
+    * I can click "Edit" to make permanent changes to my articles or comments I have posted.
+      * So that I can fix or update my text in these components.
 
-### Deleting FauxTweets
+### Deleting Article
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
+* As a logged in user, I want to be able to delete my article by clicking on a Delete button shown on articles that I published when in edit mode.
+  * When I'm on the `/account/my-stories` oe `/words/:articleId` pages:
+    * I can click "Delete" to permanently delete an article I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 ## 2. Comments
@@ -78,28 +78,28 @@
 ### Create Comments
 
 * As a logged in user, I want to be able to post new comments.
-  * When I'm on the `/fauxtweets` page:
+  * When I'm on the `/words/:articleId` page:
     * I should be able to click on the "create comment" button.
-    * I can write and submit a new comment on a FauxTweet.
-    * So that I can share my comments with my friends about that FauxTweet.
+    * I can write and submit a new comment on an article.
+    * So that I can share my comments with the internet about that article.
 
 ### Viewing Comments
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent comments on a FauxTweet.
-  * When I'm on the `/fauxtweets` page:
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent comments on an article.
+  * When I'm on the `/thoughts` page:
     * I can view the ten most recently posted comments.
-      * So that I can read and interact with the thoughts and memes of my friends.
+      * So that I can read and interact with the thoughts of the internet on the latest articles.
 
 ### Updating Comments
 
-* As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the FauxTweet.
-  * When I'm on the `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
+* As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the article.
+  * When I'm on the `/words/:articleId`, or `/account/current/thoughts` pages:
     * I can click "Edit" to make permanent changes to comments that I have posted.
-      * So that I can fix any errors I make in my comments.
+      * So that I can update my comments to the article.
 
 ### Deleting Comments
 
-* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the FauxTweet.
-  * When I'm on the `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
+* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment.
+  * When I'm on the `/words/:articleId`, or `/account/current/thoughts` pages:
     * I can click "Delete" to permanently delete a Comment I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+      * So that when I regret making that comment, I can delete it.

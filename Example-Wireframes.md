@@ -1,12 +1,12 @@
 # Wireframes
 
-## Styling Choices
-- Font Family: Google Fonts "Open Sans Regular 400", "Lato", "Sans-Serif"
+## Styling Choices: Subject to changes
+- Font Family: Roboto, sans-serif.
 - Buttons
-   - Font Color: #32a852
-   - Background Color: #edf0ee
+   - Font Color: #1e1e1e
+   - Background Color: white,
 - Login/Sign Up Form
-   - Background Color: #fff
+   - Background Color: white,
 
 ## Sign-up Page
 ![sign_up_form_insta](https://user-images.githubusercontent.com/89945390/191124332-006a6a07-cab9-4e70-8d3d-380b03ff46c1.png)
